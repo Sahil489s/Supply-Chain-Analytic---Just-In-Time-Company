@@ -1,11 +1,12 @@
 **SUPPLY CHAIN ANALYTICS - JUST IN TIME COMPANY**
-![1]()
 
-![2]()
+![1](https://github.com/Sahil489s/Supply-Chain-Analytic---Just-In-Time-Company/blob/ec4fa1cde81f2a424513ec8a45068fdfc5c65d54/assets/260401019-4641de54-2350-4a3a-a9f4-b490094328ce.png)
 
-![3]()
+![2](https://github.com/Sahil489s/Supply-Chain-Analytic---Just-In-Time-Company/blob/ec4fa1cde81f2a424513ec8a45068fdfc5c65d54/assets/260401032-c1f801eb-da1f-408a-972e-6b8ffee3398c.png)
 
-![4]()
+![3](https://github.com/Sahil489s/Supply-Chain-Analytic---Just-In-Time-Company/blob/ec4fa1cde81f2a424513ec8a45068fdfc5c65d54/assets/260401056-79d782c2-d00c-429d-9de5-9601710af2ce.png)
+
+![4](https://github.com/Sahil489s/Supply-Chain-Analytic---Just-In-Time-Company/blob/ec4fa1cde81f2a424513ec8a45068fdfc5c65d54/assets/260401545-7d770135-d211-4c80-89d0-835ea0c585db.png)
 
 **I) PROJECT DESCRIPTION**
 
@@ -186,7 +187,7 @@ To be able to solve the problem, it is first necessary to find out where the roo
 
 Based on the output of EDA, a Hypothesis issue tree was developed
 
-![image]()
+![image](https://github.com/Sahil489s/Supply-Chain-Analytic---Just-In-Time-Company/blob/ec4fa1cde81f2a424513ec8a45068fdfc5c65d54/assets/260353386-8bf8a194-2365-4276-b783-19cc9e68af50.png)
 
 A supply chain will consist of three main components: suppliers - company - customers.
 
